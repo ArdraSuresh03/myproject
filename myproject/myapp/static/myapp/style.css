@@ -1,0 +1,182 @@
+/* ===============================
+   GLOBAL BACKGROUND & FONT
+================================ */
+body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    min-height: 100vh;
+    margin: 0;
+
+    /* Rich but soft gradient */
+    background: linear-gradient(
+        135deg,
+        #eef3ff 0%,
+        #dde6f7 35%,
+        #f9fbff 70%,
+        #ffffff 100%
+    );
+
+    color: #2b2b2b;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+    background: linear-gradient(
+        90deg,
+        #4e73df,
+        #1e3c72
+    );
+    padding: 14px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 1.25rem;
+    letter-spacing: 0.6px;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h4, h5 {
+    font-weight: 600;
+    color: #1f2d3d;
+}
+
+/* ===============================
+   CARDS
+================================ */
+.card {
+    background: #ffffff;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.10);
+    transition: all 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.15);
+}
+
+/* ===============================
+   CARD IMAGE
+================================ */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ===============================
+   CARD CONTENT
+================================ */
+.card-body {
+    padding: 1.1rem 1.3rem;
+}
+
+.card-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1f2d3d;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+/* ===============================
+   BADGES (PRICE / TICKETS)
+================================ */
+.badge {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    border-radius: 12px;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.btn {
+    border-radius: 22px;
+    padding: 6px 18px;
+    font-size: 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(
+        90deg,
+        #4e73df,
+        #1e3c72
+    );
+    border: none;
+}
+
+.btn-primary:hover {
+    opacity: 0.95;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #ffffff;
+}
+
+/* ===============================
+   FORM STYLING
+================================ */
+form {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.10);
+    max-width: 680px;
+}
+
+form label {
+    font-weight: 500;
+    color: #1f2d3d;
+}
+
+input,
+textarea,
+select {
+    border-radius: 12px !important;
+    border: 1px solid #dce1eb;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.15rem rgba(78, 115, 223, 0.25);
+}
+
+/* ===============================
+   DELETE CONFIRM BOX
+================================ */
+.alert-danger {
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #777;
+    margin: 50px 0 20px;
+}

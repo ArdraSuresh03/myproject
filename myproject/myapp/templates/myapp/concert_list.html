@@ -1,0 +1,65 @@
+{% extends 'myapp/base.html' %}
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-semibold">
+        <i class="bi bi-music-note-beamed"></i> Available Concerts
+    </h4>
+    <a href="{% url 'concert_add' %}" class="btn btn-primary btn-sm">
+        <i class="bi bi-plus-circle"></i> Add Concert
+    </a>
+</div>
+
+<div class="row g-4">
+{% for concert in concerts %}
+    <div class="col-lg-4 col-md-6">
+        <div class="card concert-card h-100">
+
+            {% if concert.image %}
+            <img src="{{ concert.image.url }}" class="card-img-top">
+            {% endif %}
+
+            <div class="card-body">
+                <h6 class="card-title">{{ concert.concert_name }}</h6>
+
+                <p class="text-muted small mb-1">
+                    <i class="bi bi-calendar-event"></i>
+                    {{ concert.date_time|date:"M d, Y · h:i a" }}
+                </p>
+
+                <p class="mb-1">
+                    <i class="bi bi-geo-alt"></i>
+                    {{ concert.venue|title }}
+                </p>
+
+                <div class="d-flex justify-content-between mt-2">
+                    <span class="badge bg-success">
+                        ₹{{ concert.ticket_price }}
+                    </span>
+
+                    <span class="badge bg-info text-dark">
+                        🎟 {{ concert.available_tickets }} Tickets
+                    </span>
+                </div>
+            </div>
+
+            <div class="card-footer bg-white border-0 d-flex justify-content-between">
+                <a href="{% url 'concert_edit' concert.id %}"
+                   class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-pencil-square"></i> Edit
+                </a>
+
+                <a href="{% url 'concert_delete' concert.id %}"
+                   class="btn btn-outline-danger btn-sm">
+                    <i class="bi bi-trash"></i> Delete
+                </a>
+            </div>
+
+        </div>
+    </div>
+{% empty %}
+    <p>No concerts available.</p>
+{% endfor %}
+</div>
+
+{% endblock %}
